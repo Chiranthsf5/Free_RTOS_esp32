@@ -16,3 +16,20 @@ Target hardware	Needs a larger CPU with an MMU (Cortex-A, x86)	Small MCUs (Corte
 Footprint	Much larger	About 5-10 KB of kernel code
 Typical use	Automotive, medical and industrial systems that need safety and fault isolation	Low-cost embedded products and sensor nodes
 Licensing	Commercial (BlackBerry QNX)	Open source (MIT)
+
+
+
+
+
+
+
+
+
+
+_________________________________________________________________
+1.what is Tick:A tick is the RTOS's heartbeat, a small fixed slice of time.
+
+The chip has a hardware timer that fires an interrupt at a regular interval. Each time it fires, that is one tick. On every tick, the FreeRTOS scheduler wakes up and asks: "Which task should run now?"
+
+On ESP32 Arduino, one tick is 1 ms by default, so there are 1000 ticks per second.
+________________________________________________________________________
