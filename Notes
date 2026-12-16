@@ -1,3 +1,0 @@
-Standard FreeRTOS (vanilla RTOS) originally supported only single-core processors, which led companies like Espressif (for ESP32) and Raspberry Pi (for RP2040) to create custom Symmetric
-Multiprocessing (SMP) forks for dual-core chips. Today, official mainline FreeRTOS includes built-in SMP support directly in its standard kernel. This allows modern
-multi-core microcontrollers to run tasks across multiple cores without needing third-party modifications.
