@@ -2,3 +2,17 @@ Standard FreeRTOS (vanilla RTOS) originally supported only single-core processor
 
 
 <img width="540" height="354" alt="WhatsApp Image 2026-12-16 at 4 25 06 PM" src="https://github.com/user-attachments/assets/0391f9c4-9e59-41e7-b3d8-3a1ce7d1c94a" />
+
+Feature                  QNX Neutrino	                                        FreeRTOS
+Type	                  Microkernel RTOS	                        Small monolithic-style RTOS kernel (a scheduling library)
+Units of execution	    Processes, each with its own threads	Tasks (threads) only
+Memory protection       	Yes, each process has its own
+                       address space (needs an MMU)	None by default; an optional MPU port exists
+Drivers and services	Separate user-space processes (devb-eide, devc-ser8250, network stack)	Linked into the application firmware
+If something crashes	Only that process dies and it can be restarted	A bad task can corrupt the kernel or other tasks
+Communication	Message passing (IPC) is the core mechanism	Queues, semaphores, mutexes, task notifications
+What it provides	Full OS: POSIX, file systems, networking, GUI	Only scheduler, tasks, IPC primitives, timers and memory management
+Target hardware	Needs a larger CPU with an MMU (Cortex-A, x86)	Small MCUs (Cortex-M, ESP32, 8-bit to 32-bit)
+Footprint	Much larger	About 5-10 KB of kernel code
+Typical use	Automotive, medical and industrial systems that need safety and fault isolation	Low-cost embedded products and sensor nodes
+Licensing	Commercial (BlackBerry QNX)	Open source (MIT)
