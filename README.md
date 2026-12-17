@@ -63,7 +63,7 @@ ________________________________________________________________________
 
 
 
-Day 1 learning is :
+Day 1 learnings are :
 Freertos is original version called also vanilla rtos does not support SMP (symmetric Multiprocessing)
  espress idf modified vanilla freeRtos for SMP and later FREERTOS also launched SMP version
 Day 1 ,I created 2 Functions ,each having diffrent delay which gives diffrent blinking Pattern and passed these two functions to 2 threads created 
@@ -71,7 +71,17 @@ and i went to through refernec manual of vanilla rtos and studied vTaskDelay() a
 given higher priority to task 2 ,observed diffrent pattern because since taask/thread 2 has higher priority it prempts the thread 1 and when thread 2 go
 sleep than the cpu runs the task 1 as soon as thread 2 is awake it interrupts the and prempts the task 1 and start running
 
+Day 2 learnings are :
 
-https://github.com/user-attachments/assets/75397df0-d662-41e5-a917-7ac28a2b6770
+
+
+
+
+
+
+<img width="540" height="354" alt="image" src="https://github.com/user-attachments/assets/809762ad-3267-41bf-8f7b-faac540f7b35" />
+
+
+
 
 
