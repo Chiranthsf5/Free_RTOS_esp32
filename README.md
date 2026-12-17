@@ -70,3 +70,4 @@ Day 1 ,I created 2 Functions ,each having diffrent delay which gives diffrent bl
 and i went to through refernec manual of vanilla rtos and studied vTaskDelay() and xTaskCreatePinnedToCore() sheduler API
 given higher priority to task 2 ,observed diffrent pattern because since taask/thread 2 has higher priority it prempts the thread 1 and when thread 2 go
 sleep than the cpu runs the task 1 as soon as thread 2 is awake it interrupts the and prempts the task 1 and start running
+
