@@ -33,3 +33,40 @@ The chip has a hardware timer that fires an interrupt at a regular interval. Eac
 
 On ESP32 Arduino, one tick is 1 ms by default, so there are 1000 ticks per second.
 ________________________________________________________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Day 1 learning is :
+Freertos is original version called also vanilla rtos does not support SMP (symmetric Multiprocessing)
+ espress idf modified vanilla freeRtos for SMP and later FREERTOS also launched SMP version
+Day 1 ,I created 2 Functions ,each having diffrent delay which gives diffrent blinking Pattern and passed these two functions to 2 threads created 
+and i went to through refernec manual of vanilla rtos and studied vTaskDelay() and xTaskCreatePinnedToCore() sheduler API
+given higher priority to task 2 ,observed diffrent pattern because since taask/thread 2 has higher priority it prempts the thread 1 and when thread 2 go
+sleep than the cpu runs the task 1 as soon as thread 2 is awake it interrupts the and prempts the task 1 and start running
