@@ -14,7 +14,8 @@ COMPONNETS OF COMPUTER : CPU ,MEMORY,IO DEVICES.
 - Register :Small, high-speed storage locations inside the CPU.
 - Temporarily store data, instructions and memory addresses required during program execution.
 - Help the CPU access information quickly.
-           
+
+2)  Primary Memory and Main Memory :
 
 
 
