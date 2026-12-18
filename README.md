@@ -1,7 +1,6 @@
 OPERATING SYSTEM:
 COMPONNETS OF COMPUTER : CPU ,MEMORY,IO DEVICES.
--[NOTE: CPU: Performs the main processing operations, executes instructions, and controls the overall functioning of a computer system.
-- Microprocessor: A programmable processing chip that can implement a CPU. Other dedicated processors or controllers may handle specific tasks in an electronic device.
+-[NOTE:- Microprocessor: A programmable processing chip that can implement a CPU. Other dedicated processors or controllers may handle specific tasks in an electronic device.
 - so every cpu is micro processor but not all microprocessors are cpu.]
 1)CONTROAL AND PROCESSING UNIT : CPU:ALU+CU;
 <img width="613" height="425" alt="image" src="https://github.com/user-attachments/assets/80e69854-ccaa-4ac2-9c01-d79f5a8af3a0" />
