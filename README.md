@@ -6,6 +6,7 @@ COMPONNETS OF COMPUTER : CPU ,MEMORY,IO DEVICES.
 1)CONTROAL AND PROCESSING UNIT : CPU:ALU+CU;
 
 <img width="613" height="425" alt="image" src="https://github.com/user-attachments/assets/80e69854-ccaa-4ac2-9c01-d79f5a8af3a0" />
+
 ALU :performs all the arithmetic and logical operations
 Contoal unit:- Controls and coordinates the operations of the CPU.
 - Generates control signals to manage the execution of instructions.
