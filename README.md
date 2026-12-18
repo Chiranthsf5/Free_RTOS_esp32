@@ -1,3 +1,25 @@
+OPERATING SYSTEM:
+- CPU: Performs the main processing operations, executes instructions, and controls the overall functioning of a computer system.
+- Microprocessor: A programmable processing chip that can implement a CPU. Other dedicated processors or controllers may handle specific tasks in an electronic device.
+<img width="613" height="425" alt="image" src="https://github.com/user-attachments/assets/80e69854-ccaa-4ac2-9c01-d79f5a8af3a0" />
+
+COMPONNETS OF COMPUTER : CPU ,MEMORY,IO DEVICES.
+CPU:ALU+CU;ALU performs all the 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Standard FreeRTOS (vanilla RTOS) originally supported only single-core processors, which led companies like Espressif (for ESP32) and Raspberry Pi (for RP2040) to create custom SymmetricMultiprocessing (SMP) forks for dual-core chips. Today, official mainline FreeRTOS includes built-in SMP support directly in its standard kernel. This allows modern multi-core microcontrollers to run tasks across multiple cores without needing third-party modifications.
 
 
