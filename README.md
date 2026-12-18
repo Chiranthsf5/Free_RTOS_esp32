@@ -1,10 +1,19 @@
 OPERATING SYSTEM:
-- CPU: Performs the main processing operations, executes instructions, and controls the overall functioning of a computer system.
-- Microprocessor: A programmable processing chip that can implement a CPU. Other dedicated processors or controllers may handle specific tasks in an electronic device.
-<img width="613" height="425" alt="image" src="https://github.com/user-attachments/assets/80e69854-ccaa-4ac2-9c01-d79f5a8af3a0" />
-
 COMPONNETS OF COMPUTER : CPU ,MEMORY,IO DEVICES.
-CPU:ALU+CU;ALU performs all the 
+-[NOTE: CPU: Performs the main processing operations, executes instructions, and controls the overall functioning of a computer system.
+- Microprocessor: A programmable processing chip that can implement a CPU. Other dedicated processors or controllers may handle specific tasks in an electronic device.
+- so every cpu is micro processor but not all microprocessors are cpu.]
+1)CONTROAL AND PROCESSING UNIT : CPU:ALU+CU;
+<img width="613" height="425" alt="image" src="https://github.com/user-attachments/assets/80e69854-ccaa-4ac2-9c01-d79f5a8af3a0" />
+ALU :performs all the arithmetic and logical operations
+Contoal unit:- Controls and coordinates the operations of the CPU.
+- Generates control signals to manage the execution of instructions.
+- Coordinates data flow between the ALU, registers, memory and other system components.
+- - Small, high-speed storage locations inside the CPU.
+- Temporarily store data, instructions and memory addresses required during program execution.
+- Help the CPU access information quickly.
+           
+
 
 
 
